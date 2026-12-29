@@ -1,0 +1,9 @@
+# OQLC website — static site, no build step.
+# Netlify project: onlinequranlearningcenter (serves oqlcglobal.com)
+# NEVER deploy this repo to the duplicate project "onlinequranlearningcenter20".
+[build]
+  publish = "."
+  # No build command: plain HTML/CSS/JS served as-is.
+
+# Redirects live in _redirects and headers in _headers (kept as the single
+# source of truth). Do not duplicate them here.

@@ -1,0 +1,42 @@
+{
+ "name": "Online Quran Learning Center",
+ "short_name": "OQLC",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "bn",
+ "dir": "ltr",
+ "description": "অনলাইনে লাইভ ওয়ান-টু-ওয়ান কুরআন, তাজউইদ, হিফজ ও আরবি ভাষা শিক্ষা — প্রথম ট্রায়াল ক্লাস ফ্রি।",
+ "categories": [
+  "education"
+ ],
+ "background_color": "#fffdf6",
+ "theme_color": "#0b3d2e",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

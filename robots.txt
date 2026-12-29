@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# AI search / answer-engine crawlers are welcome (GEO visibility)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Image entries are included in the same sitemap (image:image), no separate image sitemap
+Sitemap: https://oqlcglobal.com/sitemap.xml

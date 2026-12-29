@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*secret*
+
+# Local / OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+
+# Deploy artifacts (source is this repo; zips are not)
+*.zip
+.netlify/
+
+# Dependencies / build output if tooling is added later
+node_modules/
+dist/

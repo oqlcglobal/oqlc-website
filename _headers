@@ -1,0 +1,189 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: unsafe-none
+  X-Permitted-Cross-Domain-Policies: none
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://news.google.com https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://i.ytimg.com https://c.clarity.ms https://*.clarity.ms; connect-src 'self' https://news.google.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms; frame-src https://news.google.com https://www.googletagmanager.com https://tagassistant.google.com https://tagmanager.google.com https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://trial.oqlcglobal.com; base-uri 'self'; object-src 'none'; frame-ancestors 'self' https://tagassistant.google.com https://tagmanager.google.com
+/*.jpg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/*.ico
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/*.pdf
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/resources/*.pdf
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/*.html
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/resources/*.html
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/*.html
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/*.webp
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+/
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/noor-mohammad
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/noor-mohammad-en
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+
+/*.mp4
+  Cache-Control: public, max-age=604800, stale-while-revalidate=604800
+/site.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400
+/llms.txt
+  Cache-Control: public, max-age=86400
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+
+# Clean-URL HTML cache (same policy as /*.html; _headers matches request path)
+/hifz
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/tajweed
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/qaida
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/arabic
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/faq
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/terms
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-class-guide
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/bacchader-tajweed-kokhon-shuru-korben
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/bacchader-online-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/mohilader-online-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/probashi-bangalider-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/boyoskoder-quran-shikkha
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/safety
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/policies
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/free-tools
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/curriculum
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/compare
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-class-london
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-class-new-york
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-class-toronto
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-class-saudi-arabia
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/resources/qaida-chart
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/resources/tajweed-checklist
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/resources/ampara-practice-tracker
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/resources/parent-practice-guide
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/interactive-tools
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/teachers
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/bacchader-online-quran-shikkha
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/bacchader-hifz-routine
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-hifz-course-for-kids-abroad
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog-tajweed
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en-courses
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en-safety
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en-policies
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en-terms
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/en-privacy
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/probashi-timezone-onujayi-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/boyosh-onujayi-bacchader-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/tajweed-er-sadharon-bhul
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/basay-protidin-quran-onushilon
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/qaida-theke-quran-kotodin-lagbe
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+
+/robots.txt
+  Cache-Control: public, max-age=86400
+/*.vtt
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+# Qaida PWA + progress sample (2026-12-26)
+/free-tools/qaida/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400
+/free-tools/qaida/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  Service-Worker-Allowed: /free-tools/qaida/
+/free-tools/qaida/
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/free-tools/qaida/*.html
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/free-tools/qaida/*.js
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/free-tools/qaida/*.css
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/free-tools/qaida/icons/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+/progress-report-sample/
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/progress-report-sample/*.pdf
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+# Clean-URL HTML cache for pages added 2026-12-26 (iteration 22)
+/female-quran-teacher
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/safeguarding
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-classes-for-kids
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-classes-uk
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-classes-usa
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-classes-canada
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/online-quran-classes-australia
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+
+/progress-report-sample/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+# Clean-URL HTML cache for newest blog pages (2026-12-28 deep-check)
+/blog/female-quran-teacher-no-extra-charge
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/online-quran-classes-canada-winter-routine
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/uk-bengali-child-forgetting-bangla-quran-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/baccha-horof-chene-jora-lagate-pare-na-keno
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/online-class-e-obbhibhabok-pashe-bosben-ki
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
