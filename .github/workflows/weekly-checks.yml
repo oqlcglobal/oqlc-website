@@ -1,0 +1,21 @@
+name: Weekly website checks
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check key files exist
+        run: |
+          test -f index.html
+          test -f sitemap.xml
+          test -f robots.txt
+          echo "Key files OK"
+      - name: Check live site responds
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://oqlcglobal.com/)
+          echo "Homepage HTTP $code"
+          test "$code" = "200"
