@@ -17,9 +17,9 @@ jobs:
           for p in files:
               s = p.read_text(encoding='utf-8')
               if 'hasCredential' not in s:
-                  s = s.replace('"name": "Noor Mohammad", ', '"name": "Noor Mohammad", ' + cred)
+                  s = re.sub(r'("author": \{"@type": "Person", "name": "[^"]+", )', lambda m: m.group(1) + cred, s, count=1)
               if p.parent.name == 'blog':
-                  s = s.replace('>Noor Mohammad</a>', '>Noor Mohammad</a> (Hifz, Fazilat, Dawra)')
+                  s = s.replace(' (Hifz, Fazilat, Dawra) (Hifz, Fazilat, Dawra)', ' (Hifz, Fazilat, Dawra)')
                   if '(Hifz, Fazilat, Dawra)' not in s:
                       s = re.sub(r'(<h1[^>]*>.*?</h1>)', r'\1\n<p class="author-byline">Written by <a href="/noor-mohammad-en">Noor Mohammad</a> (Hifz, Fazilat, Dawra)</p>', s, count=1, flags=re.S)
               p.write_text(s, encoding='utf-8')
