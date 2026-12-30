@@ -39,12 +39,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <body>
 <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7963V74" title="Google Tag Manager" aria-hidden="true" tabindex="-1" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <header class="top">
-  <img src="icons/logo-badge-ivory.png" alt="Online Quran Learning Center লোগো" width="52" height="52" decoding="async">
+  <img src="icons/logo-badge-ivory.png" alt="Online Quran Learning Center লোগো" width="52" height="52" loading="eager" decoding="async">
   <div>
     <p class="brand">Online Quran Learning Center</p>
     <p class="sub">প্রবাসী বাঙালি পরিবারের জন্য ফ্রি টুল</p>
   </div>
-  <button id="installBtn" class="install" hidden>ফোনে ইনস্টল করুন</button>
+  <button type="button" id="installBtn" class="install" hidden>ফোনে ইনস্টল করুন</button>
 </header>
 
 <main id="main-content">
@@ -80,7 +80,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="progresswrap"><div id="progressBar" class="progressbar"></div></div>
     <p id="progressText" class="muted"></p>
     <div id="letters" class="letters"></div>
-    <button id="resetBtn" class="ghost">আজকের চিহ্ন মুছুন</button>
+    <button type="button" id="resetBtn" class="ghost">আজকের চিহ্ন মুছুন</button>
   </section>
 
   <section class="card" aria-labelledby="quizH">
@@ -89,7 +89,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div id="quizOptions" class="options"></div>
     <p id="quizMsg" role="status"></p>
     <p class="muted" id="quizScore"></p>
-    <button id="nextQuiz" class="primary">পরের হরফ</button>
+    <button type="button" id="nextQuiz" class="primary">পরের হরফ</button>
   </section>
 
   <section class="card trust">
