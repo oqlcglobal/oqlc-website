@@ -695,7 +695,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:2p
 #oqlc-cookie.oqlc-cookie-show p{flex:1 1 260px}
 #oqlc-cookie button{pointer-events:auto!important;position:relative;z-index:1}
 body:has(#oqlc-cookie.oqlc-cookie-show) .oq-sticky-bar,body:has(#oqlc-cookie.oqlc-cookie-show) .sticky-bar{display:none!important}
-@media print{#oqlc-cookie{display:none!important}}</style><style>.oq-brand img{transform:none!important}</style></head>
+@media print{#oqlc-cookie{display:none!important}}</style><style>.oq-brand img{transform:none!important}</style><style id="oqlc-design7-1">/* 30 Dec 2026 fix1: cookie compact above sticky CTA, sticky never hidden */
+@media(max-width:768px){
+ body:has(#oqlc-cookie.oqlc-cookie-show) .oq-sticky-bar,body:has(#oqlc-cookie.oqlc-cookie-show) .sticky-bar{display:flex!important}
+ #oqlc-cookie.oqlc-cookie-show{bottom:calc(76px + env(safe-area-inset-bottom))!important;left:10px!important;right:10px!important;border-radius:14px!important;padding:8px 10px!important;font-size:11px!important}
+ body{padding-bottom:76px}
+}
+</style></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7963V74" title="Google Tag Manager" aria-hidden="true" tabindex="-1"
