@@ -187,9 +187,3 @@
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
 /blog/online-class-e-obbhibhabok-pashe-bosben-ki
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
-
-/assets/*.css
-  Cache-Control: public, max-age=31536000, immutable
-
-/assets/*.js
-  Cache-Control: public, max-age=31536000, immutable
