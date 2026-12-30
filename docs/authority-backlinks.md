@@ -25,4 +25,4 @@ Updated: 2026-12-30. Rules: free only, no spam/fake/paid, no duplicate submissio
 
 ## Review system
 - Ask genuine students/parents only, after classes, using Google link above and Facebook reviews link on homepage. No fake, incentivized, or gated reviews. Reply to each new review.
-- Note: homepage hero still shows Google 4 reviews in places while GBP/footer show 5; update counts together when next review lands.
+- Note: homepage Google count fixed 4 -> 5 in index.html + en.html 2026-12-30 (commits d1199e4 and en fix), verified live matching GBP/footer 5. Tilawat card -> /curriculum verified live. - GSC 2026-12-30 (correct account): Links report external total 6, all medium.com; directory links not yet in GSC. Internal links 469. - Brownbook: existing OQLC listing in account (do not duplicate). - BD Business Finder: no OQLC listing found; login skipped per owner, verified membership is paid so not pursued; editorial pitch sent via contact form 2026-12-30 (no paid/sponsored placement).
