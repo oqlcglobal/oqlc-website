@@ -117,7 +117,7 @@ body:has(#oqlc-cookie[style*="block"]) .oq-sticky-bar,body:has(#oqlc-cookie[styl
 }
 @media(min-width:769px){
 #oqlc-cookie{left:0!important;right:0!important;bottom:0!important;margin:0!important;max-width:none!important;padding:10px 22px!important;font-size:12.5px!important;line-height:1.45!important;border-radius:0!important;border-left:0!important;border-right:0!important;border-bottom:0!important}
-body:has(#oqlc-cookie[style*="block"]) #oqlc-cookie{display:flex!important;align-items:center;gap:14px}
+body:has(#oqlc-cookie[style*="block"]) #oqlc-cookie{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:14px}
 #oqlc-cookie p{display:block!important;margin:0!important;flex:1}
 #oqlc-cookie button{margin:0!important;flex:none;white-space:nowrap}
 }
@@ -134,7 +134,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:2p
 @media(min-width:768px) and (max-width:1080px){.oq-unav-links{display:flex!important;gap:13px!important}.oq-unav-links a{font-size:13.5px!important;white-space:nowrap}.oq-unav-burger{display:none!important}.oq-unav-cta{display:none!important}.oq-unav-brand{font-size:14px!important}}
 @media(max-width:640px){
 .page-hero{padding:112px 0 40px!important}
-#oqlc-cookie{display:flex!important;align-items:center;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;font-size:10.5px!important;line-height:1.35!important}
+#oqlc-cookie{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;font-size:10.5px!important;line-height:1.35!important}
 #oqlc-cookie p{flex:1;margin:0!important}
 #oqlc-cookie button{min-height:44px!important;margin:0!important;padding:8px 12px!important;font-size:12px!important;white-space:nowrap}
 .oq-unav-brand img{width:46px!important;height:46px!important}.oq-unav-brand picture{width:46px;height:46px}
@@ -145,7 +145,46 @@ a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:2p
 #oqlc-cookie.oqlc-cookie-show p{flex:1 1 260px}
 #oqlc-cookie button{pointer-events:auto!important;position:relative;z-index:1}
 body:has(#oqlc-cookie.oqlc-cookie-show) .oq-sticky-bar,body:has(#oqlc-cookie.oqlc-cookie-show) .sticky-bar{display:none!important}
-@media print{#oqlc-cookie{display:none!important}}</style><style>.oq-brand img{transform:none!important}</style></head>
+@media print{#oqlc-cookie{display:none!important}}</style><style>.oq-brand img{transform:none!important}</style><style id="oq-polish-2026-12-30">
+/* premium polish: contrast, rhythm, micro-interaction */
+:root{--oq-ink:#17352a}
+body{color:var(--oq-ink)}
+p,.sub,.course p{color:#335247}
+section{padding-top:72px;padding-bottom:72px}
+@media(max-width:760px){section{padding-top:44px;padding-bottom:44px}}
+a,button{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:3px}
+.course,.card{transition:transform .25s ease,box-shadow .25s ease}
+.course:hover,.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,61,46,.16)}
+/* 1 cookie: one compact bar, never covers pill/sticky */
+#oqlc-cookie{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:10px;left:10px!important;right:10px!important;bottom:calc(82px + env(safe-area-inset-bottom))!important;max-width:760px!important;margin:0 auto!important;padding:8px 12px!important;border-radius:14px!important;font-size:11.5px!important;line-height:1.35!important;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+#oqlc-cookie p{flex:1;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#oqlc-cookie button{flex:none;margin:0!important;min-height:40px!important;padding:8px 16px!important;white-space:nowrap;border-radius:999px!important}
+@media(min-width:761px){#oqlc-cookie{bottom:16px!important;font-size:12.5px!important}}
+/* 6 header declutter: hide why/blog on desktop (still in mobile menu/footer) */
+@media(min-width:1081px){.oq-unav-links li:nth-child(2),.oq-unav-links li:nth-child(6){display:none}.oq-unav-links{gap:26px}.oq-unav-links a{color:rgba(255,255,255,.92)}}
+/* 3 trust once: remove duplicate stats strip */
+.hero-stats{display:none!important}
+.hero{padding-bottom:64px!important}
+/* 2 hero founder visual first screen */
+.oq-hero-visual{width:104px;height:104px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #e8c97a;box-shadow:0 16px 36px rgba(0,0,0,.35);display:block;margin:18px auto 4px}
+@media(min-width:900px){
+ .hero{text-align:left;padding-top:132px!important}
+ .hero-in{max-width:1140px;padding-right:360px;min-height:430px}
+ .hero-sub{margin-left:0}.hero-ctas,.oq-trust-pills{justify-content:flex-start!important}
+ .oq-hero-visual{position:absolute;right:22px;top:8px;width:300px;height:400px;border-radius:160px 160px 24px 24px;margin:0}
+ .arch{margin-left:0}
+}
+/* 5 course card: shorter, one primary CTA */
+.course{padding:24px!important}
+.course-icon{width:52px!important;height:52px!important;font-size:24px!important;margin-bottom:12px!important}
+.course-link{display:inline-block;margin-top:10px;font-weight:700;color:#0b3d2e;text-decoration:underline;text-underline-offset:4px}
+.course a[href*="wa.me"]{background:linear-gradient(135deg,#f2d98c,#c9a227)!important;color:#052018!important;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none;display:inline-block;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+/* pricing probashi highlight */
+.oq-probashi-highlight{outline:2px solid #c9a227;box-shadow:0 18px 44px rgba(201,162,39,.28);position:relative}
+.oq-probashi-highlight::before{content:"প্রবাসী পরিবারের জন্য";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#f2d98c,#c9a227);color:#052018;font-weight:800;font-size:13px;padding:5px 16px;border-radius:999px;white-space:nowrap;z-index:2}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7963V74" title="Google Tag Manager" aria-hidden="true" tabindex="-1"

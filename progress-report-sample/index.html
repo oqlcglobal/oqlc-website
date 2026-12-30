@@ -49,7 +49,46 @@ table{width:100%;border-collapse:collapse}th,td{padding:.5rem .6rem;border-botto
 @media(max-width:560px){th,td{padding:.45rem .35rem;font-size:.95rem}.bar{min-width:90px}}
 </style>
 <script data-oqlc-gtm-context="1">(function(){if(window.__oqlcCtx)return;window.__oqlcCtx=1;var p=(location.pathname||'/').toLowerCase().replace(/\.html$/,'').replace(/\/index$/,'/');var seg=p.split('/').filter(Boolean);var last=seg.length?seg[seg.length-1]:'';var course='';if(/(^|-)qaida(-|$)/.test(last)||last==='qaida')course='qaida';else if(last.indexOf('tajweed')>-1)course='tajweed';else if(last.indexOf('hifz')>-1)course='hifz';else if(last.indexOf('arabic')>-1)course='arabic';var country='';if(/(^|-)(uk|london)(-|$)/.test(p))country='uk';else if(/(^|-)(usa|new-york)(-|$)/.test(p))country='usa';else if(/(^|-)(canada|toronto)(-|$)/.test(p))country='canada';else if(p.indexOf('australia')>-1)country='australia';else if(/(saudi|gulf|qatar|uae|kuwait|bahrain|oman)/.test(p))country='gulf';else if(/(probashi|abroad|timezone)/.test(p))country='other';var is404=(last==='404'||document.title.indexOf('পেজটি পাওয়া যায়নি')===0);var type='other';if(is404)type='404';else if(p==='/'||p==='/en')type='home';else if(last==='female-quran-teacher'||last==='mohilader-online-quran-class')type='female_teacher';else if(last==='noor-mohammad'||last==='noor-mohammad-en')type='portfolio';else if(seg[0]==='blog'||last.indexOf('blog')===0)type='blog';else if(seg[0]==='free-tools'||seg[0]==='resources'||last==='interactive-tools'||last==='free-tools'||last==='progress-report-sample')type='tool';else if(country&&/(online-quran-class|probashi)/.test(p))type='country';else if(course||/(curriculum|bacchader-online|boyoskoder|online-quran-classes-for-kids|en-courses)/.test(last))type='course';var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];var q=new URLSearchParams(location.search);var utm={};keys.forEach(function(k){var v=q.get(k);if(v)utm[k]=v.slice(0,120);});try{if(Object.keys(utm).length)sessionStorage.setItem('oqlc_utm',JSON.stringify(utm));else{var s=sessionStorage.getItem('oqlc_utm');if(s)utm=JSON.parse(s)||{};}}catch(e){}window.dataLayer=window.dataLayer||[];var ctx={event:'oqlc_page_context',page_type:type,course_name:course,country_intent:country,page_path:location.pathname};['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(utm[k])ctx[k]=utm[k];});window.dataLayer.push(ctx);if(is404){var rh='',rp='';try{if(document.referrer){var r=new URL(document.referrer);rh=r.hostname;rp=r.pathname;}}catch(e){}window.dataLayer.push({event:'page_not_found',page_path:location.pathname,referrer_host:rh,referrer_path:rp});}function rewrite(){if(!utm||!Object.keys(utm).length)return;document.querySelectorAll('a[href*="trial.oqlcglobal.com"]').forEach(function(a){try{var u=new URL(a.href);if(u.hostname!=='trial.oqlcglobal.com')return;var oldContent=u.searchParams.get('utm_content');keys.forEach(function(k){if(utm[k])u.searchParams.set(k,utm[k]);});if(!utm.utm_content&&oldContent)u.searchParams.set('utm_content',oldContent);a.href=u.toString();}catch(e){}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',rewrite);else rewrite();})();</script>
-</head>
+<style id="oq-polish-2026-12-30">
+/* premium polish: contrast, rhythm, micro-interaction */
+:root{--oq-ink:#17352a}
+body{color:var(--oq-ink)}
+p,.sub,.course p{color:#335247}
+section{padding-top:72px;padding-bottom:72px}
+@media(max-width:760px){section{padding-top:44px;padding-bottom:44px}}
+a,button{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:3px}
+.course,.card{transition:transform .25s ease,box-shadow .25s ease}
+.course:hover,.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,61,46,.16)}
+/* 1 cookie: one compact bar, never covers pill/sticky */
+#oqlc-cookie{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:10px;left:10px!important;right:10px!important;bottom:calc(82px + env(safe-area-inset-bottom))!important;max-width:760px!important;margin:0 auto!important;padding:8px 12px!important;border-radius:14px!important;font-size:11.5px!important;line-height:1.35!important;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+#oqlc-cookie p{flex:1;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#oqlc-cookie button{flex:none;margin:0!important;min-height:40px!important;padding:8px 16px!important;white-space:nowrap;border-radius:999px!important}
+@media(min-width:761px){#oqlc-cookie{bottom:16px!important;font-size:12.5px!important}}
+/* 6 header declutter: hide why/blog on desktop (still in mobile menu/footer) */
+@media(min-width:1081px){.oq-unav-links li:nth-child(2),.oq-unav-links li:nth-child(6){display:none}.oq-unav-links{gap:26px}.oq-unav-links a{color:rgba(255,255,255,.92)}}
+/* 3 trust once: remove duplicate stats strip */
+.hero-stats{display:none!important}
+.hero{padding-bottom:64px!important}
+/* 2 hero founder visual first screen */
+.oq-hero-visual{width:104px;height:104px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #e8c97a;box-shadow:0 16px 36px rgba(0,0,0,.35);display:block;margin:18px auto 4px}
+@media(min-width:900px){
+ .hero{text-align:left;padding-top:132px!important}
+ .hero-in{max-width:1140px;padding-right:360px;min-height:430px}
+ .hero-sub{margin-left:0}.hero-ctas,.oq-trust-pills{justify-content:flex-start!important}
+ .oq-hero-visual{position:absolute;right:22px;top:8px;width:300px;height:400px;border-radius:160px 160px 24px 24px;margin:0}
+ .arch{margin-left:0}
+}
+/* 5 course card: shorter, one primary CTA */
+.course{padding:24px!important}
+.course-icon{width:52px!important;height:52px!important;font-size:24px!important;margin-bottom:12px!important}
+.course-link{display:inline-block;margin-top:10px;font-weight:700;color:#0b3d2e;text-decoration:underline;text-underline-offset:4px}
+.course a[href*="wa.me"]{background:linear-gradient(135deg,#f2d98c,#c9a227)!important;color:#052018!important;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none;display:inline-block;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+/* pricing probashi highlight */
+.oq-probashi-highlight{outline:2px solid #c9a227;box-shadow:0 18px 44px rgba(201,162,39,.28);position:relative}
+.oq-probashi-highlight::before{content:"প্রবাসী পরিবারের জন্য";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#f2d98c,#c9a227);color:#052018;font-weight:800;font-size:13px;padding:5px 16px;border-radius:999px;white-space:nowrap;z-index:2}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
 <body>
 <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7963V74" title="Google Tag Manager" aria-hidden="true" tabindex="-1" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <header class="top">
