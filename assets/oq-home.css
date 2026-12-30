@@ -552,3 +552,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:3p
  .oq-pr-card{padding:18px!important}
  h2{font-size:28px!important;line-height:1.25!important}
 }
+
+/* URGENT mobile hero overlap fix 2026-12-30: Bismillah cut, heading over founder arch, crowded text */
+.oq-hero-visual figcaption{position:static!important;display:block;margin-top:8px;line-height:1.45}
+@media(max-width:899px){
+.hero{padding-top:104px!important;padding-bottom:52px!important;overflow:hidden}
+.hero-in,.hero .wrap{max-width:100%!important;padding-left:18px!important;padding-right:18px!important;min-height:0!important}
+.arch{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important;margin:0 auto 14px!important;padding:10px 8px 6px!important;line-height:1.9!important;white-space:normal!important;text-align:center!important}
+.arch *{max-width:100%!important;overflow:visible!important;line-height:1.9!important}
+.hero .arabic{font-size:clamp(22px,7vw,30px)!important;line-height:2!important;padding:6px 4px!important;overflow:visible!important;white-space:normal!important}
+figure.oq-hero-visual{position:relative!important;width:150px!important;height:auto!important;max-width:46vw!important;margin:16px auto 18px!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;background:transparent!important;text-align:center}
+figure.oq-hero-visual a{display:block;width:150px;max-width:46vw;height:190px;margin:0 auto;overflow:hidden;border-radius:80px 80px 22px 22px;border:3px solid #e8c97a;box-shadow:0 16px 36px rgba(0,0,0,.35)}
+figure.oq-hero-visual img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:top center!important;display:block!important;border-radius:0!important}
+figure.oq-hero-visual figcaption{display:block!important;width:220px;max-width:78vw;margin:10px auto 0!important;font-size:13px!important;line-height:1.5!important;color:#f6ead0!important;text-align:center}
+.hero h1{margin-top:18px!important;font-size:clamp(30px,9vw,38px)!important;line-height:1.28!important;letter-spacing:0!important;position:relative;z-index:2;clear:both}
+.hero-sub{margin-top:16px!important;font-size:16.5px!important;line-height:1.75!important}
+.hero-ctas{gap:12px!important;margin-top:22px!important}
+.oq-trust-pills{gap:8px!important;margin-top:18px!important;line-height:1.5}
+}
+@media(max-width:380px){.hero{padding-top:96px!important}.hero h1{font-size:29px!important}figure.oq-hero-visual a{width:132px;height:168px}}
