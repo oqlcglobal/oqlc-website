@@ -553,7 +553,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #e8c97a;outline-offset:3p
  h2{font-size:28px!important;line-height:1.25!important}
 }
 
-/* URGENT mobile hero overlap fix 2026-12-30: Bismillah cut, heading over founder arch, crowded text */
+}/* URGENT mobile hero overlap fix 2026-12-30: Bismillah cut, heading over founder arch, crowded text */
 .oq-hero-visual figcaption{position:static!important;display:block;margin-top:8px;line-height:1.45}
 @media(max-width:899px){
 .hero{padding-top:104px!important;padding-bottom:52px!important;overflow:hidden}
@@ -571,3 +571,6 @@ figure.oq-hero-visual figcaption{display:block!important;width:220px;max-width:7
 .oq-trust-pills{gap:8px!important;margin-top:18px!important;line-height:1.5}
 }
 @media(max-width:380px){.hero{padding-top:96px!important}.hero h1{font-size:29px!important}figure.oq-hero-visual a{width:132px;height:168px}}
+
+figure.oq-hero-visual figcaption a{display:inline!important;width:auto!important;height:auto!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;background:transparent!important;color:#e8c97a!important;text-decoration:underline}
+@media(min-width:900px){figure.oq-hero-visual figcaption{width:300px;margin-left:auto;margin-right:auto;text-align:center;color:#f6ead0;font-size:13.5px}}
