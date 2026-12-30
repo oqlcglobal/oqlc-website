@@ -62,6 +62,13 @@ Last updated: 2026-12-30
 - [Quran class for probashi Bengalis (Bengali)](https://oqlcglobal.com/probashi-bangalider-quran-class)
 - [Online Hifz course for kids abroad (English)](https://oqlcglobal.com/online-hifz-course-for-kids-abroad)
 - [Parent guide: teaching kids Quran online (Bengali)](https://oqlcglobal.com/online-quran-class-guide)
+
+
+## Authority and free resources (added 2026-12-30)
+- [Research snapshot: 55 active students across 21 countries or regions, methodology and limitations](https://oqlcglobal.com/research)
+- [Free Quran learning tools in English](https://oqlcglobal.com/en-free-tools)
+- [Watch: OQLC introduction video with VideoObject schema and English transcript summary](https://oqlcglobal.com/watch)
+- Citation note: cite the research aggregate only with its 2026-12-30 date; it is an operating aggregate, not a survey or market study.
 - [Curriculum](https://oqlcglobal.com/curriculum)
 - [Compare OQLC with other academies](https://oqlcglobal.com/compare)
 - [Level test, quiz and fee calculator](https://oqlcglobal.com/interactive-tools)
