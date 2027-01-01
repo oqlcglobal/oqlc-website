@@ -187,3 +187,7 @@
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
 /blog/online-class-e-obbhibhabok-pashe-bosben-ki
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/child-reads-qaida-at-home-but-freezes-in-class
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
+/blog/gulf-parents-quran-class-time-after-school
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600
